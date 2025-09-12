@@ -1,2 +1,2 @@
-# first-project
-start with some backend
+# Mood-Based Playlist Analyzer
+start with flask
